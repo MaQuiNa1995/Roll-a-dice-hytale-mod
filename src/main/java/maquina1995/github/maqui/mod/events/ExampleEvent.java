@@ -11,4 +11,7 @@ public class ExampleEvent {
         player.sendMessage(Message.raw("Bienvenido al servidor " + player.getDisplayName() + " !"));
     }
     
+    
+    
+    
 }

@@ -16,7 +16,7 @@ public class RollCommand extends AbstractCommand {
 	private Random random = new Random();
 
 	public RollCommand() {
-		super("roll", "Tira un dado del 1-100", false);
+		super("roll", "roll a dice 1-100", false);
 		setPermissionGroup(null);
 	}
 	
@@ -26,7 +26,7 @@ public class RollCommand extends AbstractCommand {
 
 		int result = this.random.nextInt(100) + 1;
 		
-		context.sendMessage(Message.raw(context.sender().getDisplayName() + " ha sacado un: " + result + " !"));
+		context.sendMessage(Message.raw(context.sender().getDisplayName() + " rolled a:" + result + " !"));
 		return CompletableFuture.<Void>completedFuture(null);
 	}
 
