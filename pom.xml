@@ -6,9 +6,9 @@
 						
 	<modelVersion>4.0.0</modelVersion>
 
-	<groupId>maquina1995.github</groupId>
+	<groupId>maquina1995.github.maqui</groupId>
 	<artifactId>roll</artifactId>
-	<version>1.0.0</version>
+	<version>1.1.0</version>
 
 	<properties>
 		<maven.compiler.source>25</maven.compiler.source>
