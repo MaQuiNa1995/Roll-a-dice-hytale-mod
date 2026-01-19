@@ -1,8 +1,8 @@
 {
-  "Group": "maquina1995.github",
-  "Name": "maqui-mod",
-  "Version": "1.0.0",
-  "Description": "mod con algunas utilidades para jugar con un amigo",
+  "Group": "maquina1995.github.maqui",
+  "Name": "roll",
+  "Version": "1.1.0",
+  "Description": "mod that add a simple command /roll to roll a dice with optional arguments for custom max values of the roll",
   "Authors": [
     {
       "Name": "Maquina1995",
@@ -16,5 +16,5 @@
   "OptionalDependencies": {},
   "DisabledByDefault": false,
   "IncludesAssetPack": false,
-  "Main": "maquina1995.github.maqui.mod.Main"
+  "Main": "maquina1995.github.maqui.roll.Main"
 }
